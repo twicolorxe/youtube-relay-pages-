@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube Relay</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { font-size: 1.8rem; }
+    footer { margin-top: 2rem; color: #555; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>YouTube Relay</h1>
+
+  <p>
+    YouTube Relay is a small private tool that automatically relays a live
+    stream from Twitch to a YouTube channel. Its purpose is to make sure a
+    YouTube live broadcast is created, started, and ended correctly so that
+    a finished video archive (VOD) is saved on the channel after the stream.
+  </p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Watches a Twitch channel and starts only when that channel goes live.</li>
+    <li>Creates a YouTube live broadcast, connects it to the stream, and ends it when the Twitch stream finishes.</li>
+    <li>Keeps the finished broadcast on YouTube as a VOD; it does not record the stream locally.</li>
+  </ul>
+
+  <h2>YouTube access</h2>
+  <p>
+    With permission from the channel owner, the tool requests YouTube access
+    to manage live broadcasts on the specific channel chosen at sign-in. It
+    does not upload unrelated videos, change channel settings, or access any
+    other Google service.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>
+    The authorisation token is stored only on the private computer that runs
+    the relay. It is not sold, shared, or used for advertising. See the
+    <a href="privacy.html">privacy policy</a> for full details.
+  </p>
+
+  <footer>
+    Maintained by @twicolorxe. Support: twicolorxe@gmail.com
+  </footer>
+</body>
+</html>
